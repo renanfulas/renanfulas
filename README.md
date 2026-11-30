@@ -70,6 +70,17 @@ working solution.
 | **679** | automated tests on supportFAQagent, plus per-domain eval suites |
 | **2 days** | to bring one project's architecture and governance to a new domain |
 
+### Live status
+
+These badges are pulled from GitHub in real time: CI results on `main` and the merged pull request count.
+
+| | |
+|---|---|
+| **OctoBox** | [![merged PRs](https://img.shields.io/github/issues-search?query=repo%3Arenanfulas%2FOctoBox%20is%3Apr%20is%3Amerged&label=merged%20PRs&color=2ea44f)](https://github.com/renanfulas/OctoBox/pulls?q=is%3Apr+is%3Amerged) [![Full Test Suite](https://github.com/renanfulas/OctoBox/actions/workflows/full-test-suite.yml/badge.svg?branch=main)](https://github.com/renanfulas/OctoBox/actions/workflows/full-test-suite.yml) [![Security Scanners](https://github.com/renanfulas/OctoBox/actions/workflows/security-scanners.yml/badge.svg?branch=main)](https://github.com/renanfulas/OctoBox/actions/workflows/security-scanners.yml) [![E2E Nightly](https://github.com/renanfulas/OctoBox/actions/workflows/e2e-nightly.yml/badge.svg?branch=main)](https://github.com/renanfulas/OctoBox/actions/workflows/e2e-nightly.yml) |
+| **supportFAQagent** | [![merged PRs](https://img.shields.io/github/issues-search?query=repo%3Arenanfulas%2FsupportFAQagent%20is%3Apr%20is%3Amerged&label=merged%20PRs&color=2ea44f)](https://github.com/renanfulas/supportFAQagent/pulls?q=is%3Apr+is%3Amerged) [![CI](https://github.com/renanfulas/supportFAQagent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/renanfulas/supportFAQagent/actions/workflows/ci.yml) |
+| **next-assist** | [![CI](https://github.com/renanfulas/next-assist/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/renanfulas/next-assist/actions/workflows/ci.yml) |
+| **concession** | [![CI](https://github.com/renanfulas/concession/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/renanfulas/concession/actions/workflows/ci.yml) [![Security](https://github.com/renanfulas/concession/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/renanfulas/concession/actions/workflows/security.yml) |
+
 ### Projects
 
 | Project | What it is | Stack |
