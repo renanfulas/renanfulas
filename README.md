@@ -105,7 +105,7 @@ These badges are pulled from GitHub in real time: CI results on `main` and the m
 In 2022 I kept SQL queries in a repository so I wouldn't forget them. Today I lead agents and people
 on products with hundreds of pull requests. One rule stayed with me along the way: whoever runs agents
 has to understand what they write. That's why I still practice logic
-[without AI](https://github.com/renanfulas/logica-python), on purpose.
+without AI, on purpose.
 
 ### Stack
 
